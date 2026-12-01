@@ -16,10 +16,10 @@ export function GoogleMapsIcon({ className = "" }: { className?: string }) {
         </clipPath>
       </defs>
       <g clipPath={`url(#${clipId})`}>
-        <rect x="0" y="4" width="48" height="14" fill="#EA4335" />
-        <rect x="0" y="18" width="48" height="7" fill="#FBBC04" />
-        <rect x="0" y="25" width="48" height="7" fill="#34A853" />
-        <rect x="0" y="32" width="48" height="16" fill="#4285F4" />
+        <rect x="8" y="5" width="32" height="14" fill="#EA4335" />
+        <rect x="8" y="19" width="32" height="7" fill="#FBBC04" />
+        <rect x="8" y="26" width="32" height="7" fill="#34A853" />
+        <rect x="8" y="33" width="32" height="12" fill="#4285F4" />
       </g>
       <circle cx="24" cy="21" r="5.5" fill="#fff" />
     </svg>
