@@ -18,7 +18,7 @@ export const faqItems: FaqItem[] = [
   },
   {
     q: "Pourquoi est-il obligatoire de faire appel à un urbaniste agréé ?",
-    a: "La loi n° 2020-624 du 14 août 2020 instituant le Code de l'urbanisme et du domaine foncier urbain (articles 60, 65 et 76) impose que tout projet de lotissement soit conçu par un urbaniste inscrit au tableau de l'Ordre des Urbanistes. Le non-respect expose à des sanctions pénales pouvant aller jusqu'à 2 ans d'emprisonnement et 50 millions FCFA d'amende.",
+    a: "Le Code de l'urbanisme et du domaine foncier urbain (loi n° 2020-624 du 14 août 2020, modifiée en 2024) confie les plans de tout lotissement à un urbaniste agréé inscrit au tableau de l'Ordre des Urbanistes ou à un bureau d'études public de compétence reconnue (articles 60 et 65). Lotir sans approbation préalable expose à des peines allant jusqu'à 2 ans d'emprisonnement et 20 millions FCFA d'amende (article 282). Vendre des lots sans certificat de conformité est passible, au maximum, de 2 ans d'emprisonnement et de 50 millions FCFA d'amende (article 286).",
   },
   {
     q: "Intervenez-vous en dehors d'Abidjan ?",

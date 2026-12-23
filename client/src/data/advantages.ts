@@ -9,7 +9,7 @@ export interface AdvantageItem {
 }
 
 export const advantages: AdvantageItem[] = [
-  { icon: Shield, title: "Conformité légale garantie", desc: "Urbaniste Agréé inscrit au tableau de l'Ordre des Urbanistes, seule habilitation reconnue par la loi pour concevoir les projets de lotissements et opérations immobilières.", accent: "#0047AB" },
+  { icon: Shield, title: "Conformité légale garantie", desc: "Urbaniste Agréé inscrit au tableau de l'Ordre des Urbanistes, habilitation reconnue par la loi pour concevoir les projets de lotissements et opérations immobilières.", accent: "#0047AB" },
   { icon: Layers, title: "Double expertise intégrée", desc: "Urbanisme agréé et géomatique avancée (SIG, cartographie par drone, GPS de précision, géo-datavisualisation) réunis dans un même bureau d'études.", accent: "#00A86B" },
   { icon: Clock, title: "Gain de temps", desc: "Processus rodé et outils numériques performants pour des délais de livraison optimisés.", accent: "#0047AB" },
   { icon: Users, title: "Accompagnement complet", desc: "De l'étude préliminaire à l'approbation ministérielle, un interlocuteur unique pour votre projet.", accent: "#00A86B" },

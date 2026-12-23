@@ -21,10 +21,11 @@ export function RegulatoryFrame({ isDark }: { isDark: boolean }) {
               <span className="text-[#0047AB]">Urbaniste Agréé</span> ?
             </h2>
             <p className={`text-lg leading-relaxed ${isDark ? "text-white/60" : "text-[#4A5568]"}`}>
-              Depuis la loi n° 2020-624 du 14 août 2020 instituant le Code de l'urbanisme et du
-              domaine foncier urbain, tout projet de lotissement en Côte d'Ivoire doit être réalisé
-              par un urbaniste inscrit à l'Ordre National des Urbanistes de Côte d'Ivoire (O.N.U.C.I.).
-              Le non-respect de cette obligation expose à des sanctions pénales lourdes.
+              Le Code de l'urbanisme et du domaine foncier urbain (loi n° 2020-624 du 14 août 2020,
+              modifiée en 2024) confie les plans de tout lotissement à un urbaniste agréé inscrit à
+              l'Ordre National des Urbanistes de Côte d'Ivoire (O.N.U.C.I.) ou à un bureau d'études
+              public de compétence reconnue (articles 60 et 65). Lotir sans approbation préalable
+              expose à des sanctions pénales.
             </p>
           </div>
         </Reveal>
@@ -76,7 +77,8 @@ export function RegulatoryFrame({ isDark }: { isDark: boolean }) {
                   <h3 className="text-lg font-bold" style={poppins}>Votre garantie de conformité</h3>
                 </div>
                 <p className="text-white/80 text-sm leading-relaxed">
-                  Horizon Spatial est un bureau d'études d'Urbanisme Agréé et de Géomatique.
+                  Horizon Spatial est un bureau d'études d'urbanisme et de géomatique, dirigé
+                  par un urbaniste agréé (N° 028/25/ONUCI).
                   Nous garantissons la conformité légale complète de vos projets
                   de lotissement, de la conception à l'approbation.
                 </p>
