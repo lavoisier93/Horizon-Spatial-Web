@@ -31,13 +31,14 @@ export function Partners({ isDark }: { isDark: boolean }) {
           <div className="mb-12">
             <h3 className={`text-center text-sm font-semibold uppercase tracking-widest mb-8 ${isDark ? "text-white/60" : "text-[#4A5568]"}`} style={poppins}>Institutions & Ordres Professionnels</h3>
             <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
-              {institutionalPartners.map((p, i) => (
-                <a
+              {institutionalPartners.map((p, i) => {
+                const Card = p.url ? "a" : "div";
+                const link = p.url ? { href: p.url, target: "_blank", rel: "noopener noreferrer" } : {};
+                return (
+                <Card
                   key={i}
-                  href={p.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className={`group flex flex-col items-center justify-center p-6 rounded-xl border transition-all duration-300 hover:scale-105 hover:shadow-lg cursor-pointer no-underline ${
+                  {...link}
+                  className={`group flex flex-col items-center justify-center p-6 rounded-xl border transition-all duration-300 hover:scale-105 hover:shadow-lg no-underline ${p.url ? "cursor-pointer" : ""} ${
                     isDark
                       ? "bg-white/5 border-white/10 hover:bg-white/10 hover:border-white/20"
                       : "bg-white border-gray-200 hover:border-[#0047AB]/30 hover:shadow-[#0047AB]/10"
@@ -48,9 +49,11 @@ export function Partners({ isDark }: { isDark: boolean }) {
                   </div>
                   <span className={`text-xs font-bold text-center ${isDark ? "text-white/80" : "text-[#0A1628]"}`} style={poppins}>{p.name}</span>
                   <span className={`text-[10px] text-center mt-0.5 ${isDark ? "text-white/60" : "text-[#4A5568]"}`}>{p.desc}</span>
-                  <span className="text-[9px] text-[#0047AB] opacity-0 group-hover:opacity-100 transition-opacity mt-1">Visiter le site &rarr;</span>
-                </a>
-              ))}
+                  {/* Sans lien, la ligne reste réservée pour garder la hauteur des cartes. */}
+                  <span className="text-[9px] text-[#0047AB] opacity-0 group-hover:opacity-100 transition-opacity mt-1">{p.url ? <>Visiter le site &rarr;</> : <>&nbsp;</>}</span>
+                </Card>
+                );
+              })}
             </div>
           </div>
         </Reveal>

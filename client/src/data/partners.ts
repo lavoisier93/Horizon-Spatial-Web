@@ -2,7 +2,8 @@ export interface PartnerLogo {
   src: string;
   name: string;
   desc: string;
-  url: string;
+  /** Absent : logo affiché sans lien. */
+  url?: string;
 }
 
 export const institutionalPartners: PartnerLogo[] = [
@@ -11,7 +12,7 @@ export const institutionalPartners: PartnerLogo[] = [
   { src: "/assets/images/logo-oaci.jpg", name: "OACI", desc: "Ordre des Architectes", url: "https://www.oaci.ci" },
   { src: "/assets/images/logo-bnetd.jpg", name: "BNETD", desc: "Bureau National d'Études", url: "https://www.bnetd.ci" },
   { src: "/assets/images/logo-district.jpg", name: "District d'Abidjan", desc: "District Autonome", url: "https://www.abidjan.district.ci" },
-  { src: "/assets/images/logo-cnouci.png", name: "O.N.U.C.I.", desc: "Ordre National des Urbanistes", url: "https://www.onuci.org" },
+  { src: "/assets/images/logo-cnouci.png", name: "O.N.U.C.I.", desc: "Ordre National des Urbanistes" },
 ];
 
 export const technicalPartners: PartnerLogo[] = [
