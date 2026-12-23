@@ -84,7 +84,7 @@ export function Advantages({ isDark }: { isDark: boolean }) {
             </h2>
             <p className={`text-lg leading-relaxed ${isDark ? "text-white/60" : "text-[#4A5568]"}`}>
               Six raisons concrètes de confier votre projet à un bureau d'études
-              qui engage sa responsabilité d'urbaniste agréé.
+              dont le gérant engage sa responsabilité d'urbaniste agréé.
             </p>
           </div>
         </Reveal>

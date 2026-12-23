@@ -391,7 +391,7 @@ function BioSection({ isDark }: { isDark: boolean }) {
                 />
                 <ProfileFact
                   icon={<Award className="w-4 h-4" />}
-                  label="Affiliation"
+                  label="Agrément"
                   value={credentials.onuciLabel}
                 />
 

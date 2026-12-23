@@ -202,9 +202,9 @@ export function SiteFooter() {
               </li>
               <li>
                 <span className="block text-[10px] uppercase tracking-wider text-white/45">
-                  Affiliation
+                  Agrément du gérant
                 </span>
-                <span>{credentials.onuciFull}</span>
+                <span>{credentials.onuciLabel}</span>
               </li>
               <li className="pt-2">
                 <Link

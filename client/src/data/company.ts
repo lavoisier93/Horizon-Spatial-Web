@@ -140,8 +140,12 @@ export const assets: CompanyAssets = {
 /* AGRÉMENTS / AFFILIATIONS                                                   */
 /* -------------------------------------------------------------------------- */
 
+/**
+ * L'agrément et l'inscription au tableau de l'Ordre sont personnels : ils sont
+ * portés par le gérant, jamais par la société.
+ */
 export const credentials = {
-  onuciLabel: "Membre du Conseil O.N.U.C.I.",
+  onuciLabel: "Urbaniste agréé N° 028/25/ONUCI",
   onuciFull: "Ordre National des Urbanistes de Côte d'Ivoire",
 } as const;
 

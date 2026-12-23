@@ -39,6 +39,7 @@
 import { useEffect } from "react";
 import { useTheme } from "../contexts/ThemeContext";
 import { address, assets, company, contact, credentials, social } from "../data/company";
+import { founder } from "../data/founder";
 import { useJsonLd } from "../hooks/useJsonLd";
 import { usePageSeo } from "../hooks/usePageSeo";
 import { LoadingScreen } from "../components/LoadingScreen";
@@ -57,7 +58,7 @@ import { Testimonials } from "../components/sections/Testimonials";
 // ─── SEO ──────────────────────────────────────────────
 const HOME_URL = "https://www.horizonspatial.ci/";
 const HOME_TITLE = "H-Spatial | Bureau d'Études d'Urbaniste Agréé — Côte d'Ivoire";
-const HOME_DESCRIPTION = "Horizon Spatial : urbaniste agréé O.N.U.C.I. spécialisé en lotissements, aménagement foncier, promotion immobilière,géomatique et cartographie par drone en Côte d'Ivoire. Conformité légale garantie, devis gratuit.";
+const HOME_DESCRIPTION = "Horizon Spatial : cabinet d'urbaniste agréé O.N.U.C.I. spécialisé en lotissements, aménagement foncier, promotion immobilière, géomatique et cartographie par drone en Côte d'Ivoire. Conformité légale garantie, devis gratuit.";
 const HOME_IMAGE = "https://www.horizonspatial.ci/assets/images/hero-cover.webp";
 
 // ─── COMPONENT ────────────────────────────────────────
@@ -114,9 +115,15 @@ export default function Home() {
     ],
     sameAs: [social.linkedin, social.facebook],
     areaServed: "CI",
-    memberOf: {
-      "@type": "Organization",
-      name: credentials.onuciFull,
+    // Inscription à l'Ordre rattachée au gérant : la société n'en est pas membre.
+    founder: {
+      "@type": "Person",
+      name: founder.fullName,
+      url: "https://www.horizonspatial.ci/a-propos",
+      memberOf: {
+        "@type": "Organization",
+        name: credentials.onuciFull,
+      },
     },
   });
 
