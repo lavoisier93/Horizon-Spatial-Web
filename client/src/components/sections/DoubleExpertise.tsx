@@ -61,6 +61,7 @@ export function DoubleExpertise() {
                   <BadgeCheck className="w-3.5 h-3.5" />
                   {credentials.onuciLabel}
                 </span>
+                <p className="mt-3 text-white/70 text-xs leading-relaxed">{credentials.onuciMandate}</p>
 
                 <Link
                   href="/a-propos"

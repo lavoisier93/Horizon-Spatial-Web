@@ -143,9 +143,14 @@ export const assets: CompanyAssets = {
 /**
  * L'agrément et l'inscription au tableau de l'Ordre sont personnels : ils sont
  * portés par le gérant, jamais par la société.
+ *
+ * Le mandat l'est aussi. Le Conseil national comprend deux commissaires aux
+ * comptes, élus pour deux ans (loi n° 94-619 du 18 novembre 1994, article 16) :
+ * mention à revoir à chaque fin de mandat.
  */
 export const credentials = {
   onuciLabel: "Urbaniste agréé N° 028/25/ONUCI",
+  onuciMandate: "Membre du Conseil national de l'Ordre (CNOUCI), commissaire aux comptes",
   onuciFull: "Ordre National des Urbanistes de Côte d'Ivoire",
 } as const;
 

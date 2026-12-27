@@ -27,6 +27,7 @@ import {
   Quote,
   Star,
   Trophy,
+  Users,
   type LucideIcon,
 } from "lucide-react";
 
@@ -393,6 +394,11 @@ function BioSection({ isDark }: { isDark: boolean }) {
                   icon={<Award className="w-4 h-4" />}
                   label="Agrément"
                   value={credentials.onuciLabel}
+                />
+                <ProfileFact
+                  icon={<Users className="w-4 h-4" />}
+                  label="Mandat"
+                  value={credentials.onuciMandate}
                 />
 
                 {founder.cvUrl ? (
