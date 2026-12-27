@@ -383,7 +383,7 @@ function BioSection({ isDark }: { isDark: boolean }) {
                 <ProfileFact
                   icon={<Briefcase className="w-4 h-4" />}
                   label="Expérience"
-                  value={`${founder.yearsOfExperience}+ années en urbanisme, amenagement, foncier et SIG`}
+                  value={`${founder.yearsOfExperience}+ années en urbanisme, aménagement, foncier et SIG`}
                 />
                 <ProfileFact
                   icon={<MapPin className="w-4 h-4" />}
